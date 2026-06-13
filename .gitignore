@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+checkpoint/
+checkpoint_socket/
+spark-warehouse/
+
+data/prepared_batches/
